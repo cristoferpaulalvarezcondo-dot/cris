@@ -1,0 +1,1283 @@
+/* ==================================================
+   PROYECTO WEB: DAIJO STORE
+   ARCHIVO: estilos.css
+   DESCRIPCIÓN: Estilos generales de la tienda web
+   COLORES: Negro, blanco y dorado
+   ================================================== */
+
+
+/* ==================================================
+   1. ESTILOS GENERALES
+   ================================================== */
+
+/* Configuración general del documento */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ==================================================
+   2. ENCABEZADO DE LA TIENDA
+   ================================================== */
+
+/* Franja superior: logo, nombre y redes sociales */
+.franja-superior {
+    background-color: #171717;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    min-height: 90px;
+}
+
+
+/* --------------------------------------------------
+   2.1. LOGOTIPO
+   -------------------------------------------------- */
+
+/* Contenedor del logo */
+.contenedor-logo {
+    width: 80px;
+    height: 80px;
+}
+
+/* Imagen del logotipo */
+.contenedor-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* --------------------------------------------------
+   2.2. NOMBRE Y ESLOGAN DE LA TIENDA
+   -------------------------------------------------- */
+
+/* Contenedor del nombre */
+.nombre-tienda {
+    flex: 1;
+    margin-left: 15px;
+}
+
+/* Nombre principal de la tienda */
+.nombre-tienda h1 {
+    color: #D4AF37;
+    font-size: 28px;
+    margin: 0;
+}
+
+/* Descripción de la tienda */
+.nombre-tienda p {
+    color: white;
+    font-size: 13px;
+    margin: 5px 0 0;
+    letter-spacing: 2px;
+}
+
+
+/* --------------------------------------------------
+   2.3. REDES SOCIALES
+   -------------------------------------------------- */
+
+/* Contenedor de redes sociales */
+.redes-sociales {
+    text-align: right;
+}
+
+/* Texto de contacto */
+.redes-sociales p {
+    color: white;
+    font-size: 14px;
+}
+
+/* Organización de los iconos */
+.redes-sociales .iconos-redes {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Tamaño y presentación de los iconos */
+.redes-sociales .iconos-redes img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* ==================================================
+   3. BANNER PRINCIPAL
+   ================================================== */
+
+/* Contenedor del banner */
+.banner {
+    width: 100%;
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Fotografía principal del banner */
+.banner>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Texto colocado sobre la fotografía */
+.texto-banner {
+    position: absolute;
+    top: 25%;
+    left: 7%;
+    background-color: rgba(0, 0, 0, 0.65);
+    padding: 25px;
+    max-width: 450px;
+}
+
+/* Título principal del banner */
+.texto-banner h2 {
+    color: white;
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+/* Eslogan de la tienda */
+.texto-banner h3 {
+    color: #D4AF37;
+    font-size: 27px;
+    margin: 0 0 12px;
+}
+
+/* Descripción del banner */
+.texto-banner p {
+    color: white;
+    font-size: 15px;
+}
+
+/* Botón para visitar los productos */
+.texto-banner a {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #171717;
+    text-decoration: none;
+    padding: 12px 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Efecto del botón del banner */
+.texto-banner a:hover {
+    background-color: white;
+    color: #171717;
+}
+
+
+/* ==================================================
+   4. MENÚ PRINCIPAL DE NAVEGACIÓN
+   ================================================== */
+
+/* Fondo y tamaño del menú */
+.menu-principal {
+    width: 100%;
+    background-color: #D4AF37;
+}
+
+/* Organización horizontal de las opciones */
+.menu-principal ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilos de los enlaces */
+.menu-principal ul li a {
+    display: block;
+    color: #171717;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 18px 30px;
+}
+
+/* Efecto al pasar el cursor */
+.menu-principal ul li a:hover {
+    background-color: #171717;
+    color: #D4AF37;
+}
+
+
+/* ==================================================
+   5. SECCIÓN INICIO
+   ================================================== */
+
+/* Fondo y distribución de Inicio */
+.seccion-inicio {
+    width: 100%;
+    background-color: white;
+    padding: 45px 0;
+}
+
+/* Contenedor de presentación */
+.presentacion-inicio {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Título de bienvenida */
+.presentacion-inicio h2 {
+    color: #171717;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* Línea decorativa debajo del título */
+.presentacion-inicio h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Párrafos de presentación */
+.presentacion-inicio p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+
+/* ==================================================
+   6. SECCIÓN PRODUCTOS
+   ================================================== */
+
+/* Contenedor principal del catálogo */
+.seccion-productos {
+    width: 100%;
+    padding: 45px 0;
+    background-color: #f5f5f5;
+}
+
+/* --------------------------------------------------
+   6.1. TÍTULO DEL CATÁLOGO
+   -------------------------------------------------- */
+
+/* Contenedor del título */
+.titulo-productos {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Título principal */
+.titulo-productos h2 {
+    color: #171717;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Descripción del catálogo */
+.titulo-productos p {
+    color: #555555;
+    font-size: 16px;
+}
+
+
+/* --------------------------------------------------
+   6.2. CATEGORÍAS DE PRODUCTOS
+   -------------------------------------------------- */
+
+/* Contenedor de cada categoría */
+.categoria-productos {
+    width: 90%;
+    margin: 0 auto 40px;
+}
+
+/* Título de cada categoría */
+.categoria-productos h3 {
+    color: #171717;
+    font-size: 22px;
+    border-left: 5px solid #D4AF37;
+    padding-left: 12px;
+    margin-bottom: 25px;
+}
+
+
+/* --------------------------------------------------
+   6.3. CONTENEDOR DE PRODUCTOS
+   -------------------------------------------------- */
+
+/* Organización de las tarjetas en cuatro columnas */
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* --------------------------------------------------
+   6.4. TARJETAS INDIVIDUALES DE PRODUCTOS
+   -------------------------------------------------- */
+
+/* Diseño de cada tarjeta */
+.tarjeta-producto {
+    background-color: white;
+    border: 1px solid #dddddd;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Imagen de cada producto */
+.tarjeta-producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Nombre del producto */
+.tarjeta-producto h4 {
+    color: #171717;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+/* Descripción del producto */
+.tarjeta-producto p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 42px;
+}
+
+/* Precio del producto */
+.tarjeta-producto .precio {
+    display: block;
+    color: #a78316;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Efecto al pasar el cursor sobre la tarjeta */
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    border-color: #D4AF37;
+}
+
+
+/* ==================================================
+   7. SECCIÓN NOSOTROS
+   ================================================== */
+
+/* Contenedor principal de Nosotros */
+.seccion-nosotros {
+    width: 100%;
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+/* Contenedor del contenido */
+.contenido-nosotros {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+}
+
+/* Título principal */
+.contenido-nosotros h2 {
+    color: #222222;
+    font-size: 30px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+/* Línea decorativa del título */
+.contenido-nosotros h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Texto introductorio de Nosotros */
+.introduccion-nosotros {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* --------------------------------------------------
+   7.1. FILAS DE HISTORIA, MISIÓN Y VISIÓN
+   -------------------------------------------------- */
+
+/* Distribución de los cuadros y las imágenes */
+.fila-nosotros {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: stretch;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+
+/* --------------------------------------------------
+   7.2. CUADROS DE TEXTO
+   -------------------------------------------------- */
+
+/* Diseño de Historia, Misión y Visión */
+.texto-nosotros {
+    background: #f5f5f5;
+    padding: 30px;
+    border-left: 5px solid #D4AF37;
+    border-radius: 5px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 250px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.texto-nosotros:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Títulos de los cuadros */
+.texto-nosotros h3 {
+    color: #a78316;
+    font-size: 21px;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+/* Párrafos de los cuadros */
+.texto-nosotros p {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+
+
+
+
+/* --------------------------------------------------
+   7.3. IMÁGENES DE NOSOTROS
+   -------------------------------------------------- */
+
+/* Contenedor de las imágenes */
+.imagen-nosotros {
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #f5f5f5;
+}
+
+/* Imágenes de Historia, Misión y Visión */
+.imagen-nosotros img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s;
+}
+
+/* Efecto de ampliación de las imágenes */
+.imagen-nosotros img:hover {
+    transform: scale(1.05);
+}
+
+
+
+/* ==================================================
+   8. SECCIÓN CONTACTOS
+   ================================================== */
+
+/* Contenedor principal */
+.seccion-contactos {
+    width: 100%;
+    padding: 70px 0;
+    background: #f1f1f1;
+}
+
+/* Contenido de la sección */
+.contenido-contactos {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Título principal */
+.contenido-contactos h2 {
+    color: #171717;
+    font-size: 32px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+/* Línea decorativa del título */
+.contenido-contactos h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: #D4AF37;
+    margin: 15px auto 0;
+}
+
+/* Texto introductorio */
+.contenido-contactos>p {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+
+/* --------------------------------------------------
+   8.1. TARJETAS DE INFORMACIÓN
+   -------------------------------------------------- */
+
+/* Organización de las tarjetas */
+.datos-contacto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Diseño individual de las tarjetas */
+.item-contacto {
+    background: #ffffff;
+    padding: 30px 20px;
+    border: 1px solid #dddddd;
+    border-bottom: 4px solid #D4AF37;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.item-contacto:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Títulos de las tarjetas */
+.item-contacto h3 {
+    color: #a78316;
+    font-size: 18px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Información de las tarjetas */
+.item-contacto p {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+
+/* ==================================================
+   9. UBICACIÓN DE LA TIENDA
+   ================================================== */
+
+/* Contenedor del mapa */
+.ubicacion-tienda {
+    margin-top: 55px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 5px;
+    border: 1px solid #dddddd;
+}
+
+/* Título de ubicación */
+.ubicacion-tienda h3 {
+    color: #171717;
+    font-size: 23px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+/* Línea decorativa del título */
+.ubicacion-tienda h3::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Mapa de Google Maps */
+.ubicacion-tienda iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 380px;
+    border: 0;
+    border-radius: 5px;
+}
+
+
+/* ==================================================
+   10. FORMULARIO DE CONTACTO
+   ================================================== */
+
+/* Contenedor principal del formulario */
+.formulario-contacto {
+    width: 100%;
+    max-width: 750px;
+    box-sizing: border-box;
+    margin: 50px auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+    text-align: left;
+}
+
+
+/* --------------------------------------------------
+   10.1. TÍTULO Y DESCRIPCIÓN DEL FORMULARIO
+   -------------------------------------------------- */
+
+/* Título del formulario */
+.formulario-contacto h3 {
+    color: #171717;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+/* Línea decorativa del título */
+.formulario-contacto h3::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Texto introductorio */
+.formulario-contacto>p {
+    color: #555555;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* --------------------------------------------------
+   10.2. CAMPOS DEL FORMULARIO
+   -------------------------------------------------- */
+
+/* Contenedor de cada campo */
+.campo-formulario {
+    margin-bottom: 20px;
+}
+
+/* Etiquetas de los campos */
+.campo-formulario label {
+    display: block;
+    color: #333333;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Campos de texto y correo */
+.campo-formulario input,
+.campo-formulario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Efecto al seleccionar un campo */
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.25);
+}
+
+/* Área de escritura del mensaje */
+.campo-formulario textarea {
+    resize: vertical;
+}
+
+
+/* --------------------------------------------------
+   10.3. BOTÓN DE ENVÍO
+   -------------------------------------------------- */
+
+/* Diseño del botón */
+.formulario-contacto button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #171717;
+    color: #ffffff;
+    border: 2px solid #D4AF37;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor por el botón */
+.formulario-contacto button:hover {
+    background: #D4AF37;
+    color: #171717;
+}
+
+
+
+/* ==================================================
+   11. PIE DE PÁGINA - FOOTER
+   ================================================== */
+
+/* Contenedor principal del pie de página */
+.pie-pagina {
+    width: 100%;
+    background: #171717;
+    color: #ffffff;
+    text-align: center;
+}
+
+
+/* --------------------------------------------------
+   11.1. CONTENIDO PRINCIPAL DEL FOOTER
+   -------------------------------------------------- */
+
+/* Espaciado de la sección */
+.contenido-footer {
+    padding: 45px 0;
+}
+
+
+/* --------------------------------------------------
+   11.2. DISTRIBUCIÓN DE LAS TRES COLUMNAS
+   -------------------------------------------------- */
+
+/* Contenedor de las columnas */
+.columnas-footer {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    text-align: left;
+}
+
+
+/* --------------------------------------------------
+   11.3. COLUMNAS DE INFORMACIÓN
+   -------------------------------------------------- */
+
+/* Contenedor individual de cada columna */
+.columna-footer {
+    padding: 10px;
+}
+
+/* Títulos de las columnas */
+.columna-footer h3 {
+    color: #D4AF37;
+    font-size: 16px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Nombre de la tienda */
+.columna-footer h2 {
+    color: #D4AF37;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* Textos de las columnas */
+.columna-footer p {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Textos destacados */
+.columna-footer strong {
+    color: #ffffff;
+}
+
+
+/* --------------------------------------------------
+   11.4. DERECHOS RESERVADOS
+   -------------------------------------------------- */
+
+/* Contenedor de derechos reservados */
+.derechos-footer {
+    background: #0d0d0d;
+    padding: 15px;
+}
+
+/* Texto de derechos reservados */
+.derechos-footer p {
+    color: #bbbbbb;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ==================================================
+   12. SECCIÓN NUESTROS SERVICIOS
+   ================================================== */
+
+/* Contenedor principal de servicios */
+.seccion-servicios {
+    width: 100%;
+    padding: 60px 0;
+    background: #f5f5f5;
+}
+
+/* Contenedor del contenido */
+.contenido-servicios {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/* --------------------------------------------------
+   12.1. TÍTULO Y DESCRIPCIÓN
+   -------------------------------------------------- */
+
+/* Título principal */
+.contenido-servicios h2 {
+    color: #171717;
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Línea decorativa dorada */
+.contenido-servicios h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Texto introductorio */
+.descripcion-servicios {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+
+/* --------------------------------------------------
+   12.2. CONTENEDOR DE TARJETAS
+   -------------------------------------------------- */
+
+/* Distribución de los tres servicios */
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* --------------------------------------------------
+   12.3. TARJETAS INDIVIDUALES
+   -------------------------------------------------- */
+
+/* Diseño de cada tarjeta */
+.tarjeta-servicio {
+    background: #ffffff;
+    padding: 35px 25px;
+    border: 1px solid #dddddd;
+    border-bottom: 4px solid #D4AF37;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.tarjeta-servicio:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Títulos de los servicios */
+.tarjeta-servicio h3 {
+    color: #a78316;
+    font-size: 19px;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+/* Descripciones de los servicios */
+.tarjeta-servicio p {
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+    text-align: center;
+}
+
+/* ==================================================
+   13. SECCIÓN EXPLORA NUESTRAS CATEGORÍAS
+   ================================================== */
+
+/* Contenedor principal */
+.seccion-categorias {
+    width: 100%;
+    padding: 60px 0;
+    background: #ffffff;
+}
+
+/* Contenedor del contenido */
+.contenido-categorias {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/* --------------------------------------------------
+   13.1. TÍTULO Y DESCRIPCIÓN
+   -------------------------------------------------- */
+
+/* Título principal */
+.contenido-categorias h2 {
+    color: #171717;
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Línea decorativa dorada */
+.contenido-categorias h2::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: #D4AF37;
+    margin: 12px auto 0;
+}
+
+/* Texto introductorio */
+.descripcion-categorias {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+
+/* --------------------------------------------------
+   13.2. DISTRIBUCIÓN DE LAS CATEGORÍAS
+   -------------------------------------------------- */
+
+/* Organización de las tarjetas en tres columnas */
+.contenedor-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+
+/* --------------------------------------------------
+   13.3. TARJETAS INDIVIDUALES
+   -------------------------------------------------- */
+
+/* Diseño de cada tarjeta */
+.tarjeta-categoria {
+    background: #f5f5f5;
+    border: 1px solid #dddddd;
+    border-radius: 5px;
+    padding: 18px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+/* Efecto al pasar el cursor */
+.tarjeta-categoria:hover {
+    transform: translateY(-6px);
+    border-color: #D4AF37;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+
+/* --------------------------------------------------
+   13.4. IMÁGENES DE LAS CATEGORÍAS
+   -------------------------------------------------- */
+
+/* Fotografías de cada categoría */
+.tarjeta-categoria img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
+}
+
+
+/* --------------------------------------------------
+   13.5. TÍTULOS Y DESCRIPCIONES
+   -------------------------------------------------- */
+
+/* Nombre de cada categoría */
+.tarjeta-categoria h3 {
+    color: #171717;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+/* Descripción de cada categoría */
+.tarjeta-categoria p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+    margin-bottom: 20px;
+}
+
+
+/* --------------------------------------------------
+   13.6. BOTONES VER PRODUCTOS
+   -------------------------------------------------- */
+
+/* Diseño de los botones */
+.boton-categoria {
+    display: inline-block;
+    background: #171717;
+    color: #ffffff;
+    border: 2px solid #D4AF37;
+    padding: 11px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el cursor */
+.boton-categoria:hover {
+    background: #D4AF37;
+    color: #171717;
+}
+
+/* BOTONES DE CONSULTA Y COMPRA POR WHATSAPP */
+
+.btn-whatsapp {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    margin: 15px auto 0;
+    padding: 12px 10px;
+    box-sizing: border-box;
+    background: #D4AF37;
+    color: #222222;
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background: #222222;
+    color: #D4AF37;
+    transform: translateY(-3px);
+}
+
+/* ==================================================
+   FIN DE LOS ESTILOS GENERALES DE DAIJO STORE
+   ================================================== */
+
+/* ==================================================
+   15. DISEÑO ADAPTABLE PARA CELULARES Y TABLETS
+   ================================================== */
+
+
+/* TABLETS */
+@media screen and (max-width: 1024px) {
+
+    /* Encabezado */
+    header {
+        padding: 15px 25px;
+    }
+
+    /* Contenedor principal */
+    main {
+        padding: 20px;
+    }
+
+    /* Productos */
+    .contenedor-productos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Secciones de Nosotros */
+    .contenido-nosotros {
+        gap: 20px;
+    }
+
+}
+
+
+/* CELULARES */
+@media screen and (max-width: 768px) {
+
+    /* Encabezado */
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    /* Logo */
+    .logo {
+        justify-content: center;
+    }
+
+    /* Iconos de redes sociales */
+    .iconos-redes {
+        justify-content: center;
+    }
+
+    /* Menú de navegación */
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li a {
+        display: block;
+    }
+
+    /* Productos */
+    .contenedor-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Secciones de Nosotros */
+    .contenido-nosotros {
+        flex-direction: column;
+    }
+
+    .imagen-nosotros {
+        width: 100%;
+        height: 280px;
+    }
+
+    /* Formulario de contacto */
+    .formulario-contacto {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Footer */
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+@media screen and (max-width: 480px) {
+
+    /* Encabezado */
+    header {
+        padding: 15px;
+    }
+
+    /* Títulos */
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    /* Productos */
+    .contenedor-productos {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tarjetas de productos */
+    .tarjeta-producto {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Imágenes */
+    .tarjeta-producto img {
+        max-width: 100%;
+    }
+
+    /* Formulario */
+    .formulario-contacto {
+        padding: 15px;
+    }
+
+    .campo-formulario input,
+    .campo-formulario textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Botón de WhatsApp */
+    .btn-whatsapp {
+        max-width: 100%;
+    }
+
+    /* Footer */
+    footer {
+        padding: 25px 15px;
+    }
+
+}
